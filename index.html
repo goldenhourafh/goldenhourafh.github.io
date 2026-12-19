@@ -79,6 +79,13 @@ section h2{font-size:clamp(28px,3.5vw,36px);margin-bottom:20px}
 .box{background:#fff;color:var(--ink);border-radius:16px;padding:26px}
 .box p{color:var(--ink)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:24px;font-size:14px;color:#52606D}
+.lead{display:flex;flex-direction:column;gap:12px}
+.lead .row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.lead label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600;color:var(--navy)}
+.lead input,.lead select{font:inherit;font-weight:400;font-size:16px;padding:10px 12px;border:1px solid #CBD5E1;border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.lead input:focus,.lead select:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.lead button{border:0;cursor:pointer;font:inherit;font-weight:700;align-self:flex-start}
+.lead-msg{margin:0;font-size:14px}
 </style>
 </head>
 <body>
@@ -160,8 +167,33 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
     <div class="box">
       <h3 style="margin-bottom:8px">Request a call</h3>
       <p style="margin:0 0 12px">Leave your number and we'll call back within an hour. Please don't include medical details; we'll talk by phone.</p>
-      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSe5Dh3E7NhBCvnKPVCUlNeTacNV8fk9hyq1pkMpB8VpNnA19Q/viewform?embedded=true" title="Request a call from Golden Hour" style="width:100%;height:1250px;border:0" loading="lazy">Loading the form…</iframe>
-      <p style="margin:8px 0 0;font-size:14px">Form not showing? <a href="https://docs.google.com/forms/d/e/1FAIpQLSe5Dh3E7NhBCvnKPVCUlNeTacNV8fk9hyq1pkMpB8VpNnA19Q/viewform" style="color:#1E3A5F">Open it in a new page</a>.</p>
+      <form id="lead" class="lead" novalidate>
+        <div class="row2">
+          <label>Your name*<input name="entry.510165350" required autocomplete="name"></label>
+          <label>Phone*<input name="entry.2032855772" type="tel" required autocomplete="tel"></label>
+        </div>
+        <div class="row2">
+          <label>Email<input name="entry.1705534368" type="email" autocomplete="email"></label>
+          <label>Best time to call<input name="entry.167639689" placeholder="e.g. weekday mornings"></label>
+        </div>
+        <label>I am a*<select name="entry.1687076855" required><option value="">Choose one</option><option>Family member or friend</option><option>Case manager or social worker</option><option>Hospital or rehab discharge planner</option><option>Placement agency</option><option>Looking for myself</option></select></label>
+        <div class="row2">
+          <label>When is care needed?<select name="entry.1927342727"><option value="">Choose one</option><option>Right away</option><option>Within a month</option><option>In 1 to 3 months</option><option>Just exploring</option></select></label>
+          <label>How will care be paid for?<select name="entry.70558710"><option value="">Choose one</option><option>Private pay</option><option>Medicaid (COPES)</option><option>Long-term care insurance</option><option>VA benefits</option><option>Not sure yet</option></select></label>
+        </div>
+        <button class="btn btn-navy" type="submit">Request a call</button>
+        <p class="lead-msg" id="lead-msg" role="status"></p>
+      </form>
+      <script>
+      document.getElementById('lead').addEventListener('submit',function(e){
+        e.preventDefault();var f=e.target,m=document.getElementById('lead-msg');
+        if(!f.checkValidity()){m.textContent='Please add your name, phone number and who you are.';m.style.color='#B42318';f.reportValidity();return;}
+        var b=f.querySelector('button');b.disabled=true;b.textContent='Sending…';
+        fetch('https://docs.google.com/forms/d/e/1FAIpQLSe5Dh3E7NhBCvnKPVCUlNeTacNV8fk9hyq1pkMpB8VpNnA19Q/formResponse',{method:'POST',mode:'no-cors',body:new URLSearchParams(new FormData(f))})
+        .then(function(){f.innerHTML='<h3 style="margin:0 0 6px">Thank you!</h3><p style="margin:0">We got your request and will call you back within an hour.</p>';})
+        .catch(function(){b.disabled=false;b.textContent='Request a call';m.style.color='#B42318';m.innerHTML='That didn\'t go through. Please call us or <a href="https://docs.google.com/forms/d/e/1FAIpQLSe5Dh3E7NhBCvnKPVCUlNeTacNV8fk9hyq1pkMpB8VpNnA19Q/viewform" style="color:#1E3A5F">use this form</a>.';});
+      });
+      </script>
     </div>
   </div></section>
 </main>
