@@ -7,7 +7,7 @@
 <meta name="description" content="Golden Hour is a six-bed adult family home opening soon in Kent, WA. Private rooms on one level, 24-hour care, and dementia, mental health and developmental disabilities care. Serving Kent, Renton, Auburn, Covington and Federal Way.">
 <meta name="google-site-verification" content="xgh9hw4psRuaBlCpbyskUg27DrzHGEd6_lR-L5A6HjI">
 <link rel="canonical" href="https://goldenhourafh.github.io/">
-<meta name="theme-color" content="#F4B942">
+<meta name="theme-color" content="#1B3354">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Golden Hour Adult Family Home | Kent, WA">
 <meta property="og:description" content="A six-bed adult family home opening soon in Kent, WA: private rooms on one level and personal 24-hour care.">
@@ -35,171 +35,438 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--gold:#F4B942;--navy:#1E3A5F;--ink:#1F2933;--sky:#EAF4FB;--cream:#FFF6E3}
-*{box-sizing:border-box}
-body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);line-height:1.6}
-h1,h2,h3{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--navy);margin:0}
+:root{color-scheme:light;--navy:#1B3354;--navy2:#24426B;--gold:#F4B942;--sun:#FFE3A1;--peach:#FDEBD3;--sky:#FFF6E4;--ink:#1A2433;--soft:#4A5668;--line:#E6DCCB}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--navy);margin:0;line-height:1.1}
+h2{font-size:clamp(30px,3.6vw,44px);font-weight:800;max-width:20ch}
+h3{font-size:20px;font-weight:700;line-height:1.3}
+p{margin:0}
 a{color:var(--navy)}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-.bar{background:var(--navy);color:#fff;text-align:center;padding:10px 16px;font-size:15px;font-weight:500}
-header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:22px;color:var(--navy)}
-.brand small{font-weight:600;font-size:15px}
-nav{display:flex;flex-wrap:wrap;gap:20px;align-items:center}
-nav a{text-decoration:none;font-weight:500}
-.btn{display:inline-block;border-radius:999px;padding:13px 22px;font-weight:700;text-decoration:none}
-.btn-gold{background:var(--gold);color:var(--navy)}
-.btn-navy{background:var(--navy);color:#fff}
-.btn-line{border:2px solid var(--navy);color:var(--navy);padding:11px 20px}
-.hero{display:flex;flex-wrap:wrap;align-items:center;gap:40px;padding:40px 24px 64px}
-.hero>div{flex:1 1 420px;min-width:0}
-.eyebrow{font-family:"Plus Jakarta Sans",sans-serif;font-weight:700;letter-spacing:2px;font-size:14px;color:#8A5A00}
-.hero h1{font-size:clamp(36px,5vw,54px);line-height:1.1;margin:12px 0 16px}
-.hero p{font-size:19px;margin:0 0 24px}
-.actions{display:flex;flex-wrap:wrap;gap:12px}
-.sun{background:var(--gold);border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:48px 24px;text-align:center;color:var(--navy)}
-.sun strong{font-family:"Plus Jakarta Sans",sans-serif;font-size:34px;font-weight:800;line-height:1.1}
-section{padding:60px 0}
-section h2{font-size:clamp(28px,3.5vw,36px);margin-bottom:20px}
-.cream{background:var(--cream)}
-.sky{background:var(--sky)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-.card{background:#fff;border-radius:16px;padding:22px}
-.card h3{font-size:19px;margin-bottom:6px}
-.card p{margin:0}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px 28px;padding-left:20px;margin:0;font-size:17px}
-.two{display:flex;flex-wrap:wrap;gap:40px}
-.two>*{flex:1 1 340px;min-width:0}
+img,svg{max-width:100%}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(24px,env(safe-area-inset-left,0px))}
+.band{padding-block:clamp(56px,7vw,104px)}
+.lede{font-size:clamp(18px,1.6vw,21px);color:var(--soft);max-width:60ch}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;border-radius:999px;padding:12px 26px;font:700 17px/1.2 "Plus Jakarta Sans",sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn svg{flex:none}
+.gold{background:var(--gold);color:var(--navy)}
+.gold:hover{background:#F7C85F}
+.navy{background:var(--navy);color:#fff}
+.navy:hover{background:var(--navy2)}
+.ghost{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.ghost:hover{background:rgba(27,51,84,.06)}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(255,246,228,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(27,51,84,.08)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 21px/1 "Plus Jakarta Sans",sans-serif;color:var(--navy);flex:none}
+.brand small{display:block;font-weight:700;font-size:13px;margin-top:3px;color:var(--soft)}
+nav{display:flex;align-items:center;gap:26px}
+nav .links{display:flex;gap:24px}
+nav .links a{text-decoration:none;font-weight:700;font-size:16px}
+nav .links a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px;text-decoration-color:var(--gold)}
+nav .btn{min-height:46px;padding:10px 20px;font-size:16px}
+@media(max-width:920px){nav .links{display:none}}
+@media(max-width:520px){nav .btn span{display:none}nav .btn{padding:10px 14px}}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--sky) 0%,#FFEFCB 55%,#FBD995 100%);position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:end;padding-top:clamp(40px,6vw,88px)}
+.chip{display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--navy);border-radius:999px;padding:8px 16px 8px 10px;font-weight:700;font-size:15px;box-shadow:0 1px 0 rgba(27,51,84,.08)}
+.chip i{width:10px;height:10px;border-radius:50%;background:#2F9E6B;box-shadow:0 0 0 4px rgba(47,158,107,.18)}
+.hero h1{font-size:clamp(40px,5.6vw,68px);font-weight:800;letter-spacing:-.02em;line-height:1.03;margin:22px 0 20px;max-width:14ch}
+.hero .lede{color:#3A4657}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.reassure{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-size:16px;color:#3A4657;padding:0;list-style:none}
+.reassure li{display:flex;align-items:center;gap:8px}
+.reassure svg{color:var(--navy)}
+.visit{background:#fff;border-radius:24px;padding:26px 26px 24px;box-shadow:0 24px 48px -28px rgba(27,51,84,.45);margin-bottom:24px;align-self:end}
+.visit h2{font-size:22px;max-width:none}
+.visit p{font-size:16px;color:var(--soft);margin-top:6px}
+.visit dl{margin:18px 0 20px;display:grid;gap:12px}
+.visit dl div{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start}
+.visit dt{color:var(--navy);padding-top:2px}
+.visit dd{margin:0;font-size:16px}
+.visit dd b{display:block;color:var(--navy)}
+.visit .btn{width:100%}
+.scene{display:block;width:100%;height:clamp(150px,20vw,290px);margin-top:-10px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.visit{margin-bottom:8px}}
+
+/* figures */
+.figs{background:var(--navy);color:#fff}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-block:44px 56px}
+.figs b{display:block;font:800 clamp(40px,4.6vw,60px)/1 "Plus Jakarta Sans",sans-serif;color:var(--gold)}
+.figs span{display:block;margin-top:10px;font-size:17px;color:#D9E3EF;max-width:22ch}
+@media(max-width:760px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}}
+
+/* who we care for */
+.who .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:start}
+.who .lede{margin-top:18px}
+.needs{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.needs li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;padding:22px 0;border-top:1px solid var(--line)}
+.needs li:last-child{border-bottom:1px solid var(--line)}
+.ico{width:56px;height:56px;border-radius:16px;background:var(--peach);color:var(--navy);display:grid;place-items:center}
+.needs p{color:var(--soft);margin-top:4px;font-size:17px}
+@media(max-width:860px){.who .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* home */
+.home{background:var(--sky)}
+.home .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:40px}
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.feat{background:#fff;border-radius:20px;padding:26px}
+.feat .ico{background:var(--sky);width:48px;height:48px;border-radius:14px;margin-bottom:16px}
+.feat p{color:var(--soft);font-size:17px;margin-top:6px}
+.note{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;font-size:17px}
+@media(max-width:900px){.feats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.feats{grid-template-columns:minmax(0,1fr)}}
+
+/* steps */
+.steps{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
+.steps li{position:relative;padding-top:64px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font:800 20px/1 "Plus Jakarta Sans",sans-serif}
+.steps li::after{content:"";position:absolute;top:22px;left:58px;right:-8px;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 14px)}
+.steps li:last-child::after{display:none}
+.steps p{color:var(--soft);font-size:17px;margin-top:6px}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr);gap:0}.steps li{padding:0 0 28px 66px;min-height:74px}.steps li::after{top:54px;bottom:6px;left:22px;right:auto;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--gold) 0 8px,transparent 8px 14px)}}
+
+/* care + pay */
+.care{background:var(--peach)}
+.care .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px)}
+.svc{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px}
+.svc li{display:flex;gap:10px;align-items:flex-start;font-size:17px}
+.svc svg{flex:none;margin-top:4px;color:var(--navy)}
+.pay{background:#fff;border-radius:24px;padding:clamp(24px,3vw,40px);align-self:start}
+.pay h3{font-size:24px}
+.pay ul{list-style:none;padding:0;margin:20px 0 0}
+.pay li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-top:1px solid var(--line);font-size:17px}
+.pay li b{font-weight:700;white-space:nowrap}
+.yes{color:#1F7A50}
+.pend{color:#8A5A00}
+.pay .small{font-size:15px;color:var(--soft);margin-top:14px}
+@media(max-width:860px){.care .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.svc{grid-template-columns:minmax(0,1fr)}}
+
+/* area + faq */
+.area .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,80px);align-items:start}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+.towns li{background:var(--sky);border-radius:999px;padding:6px 14px;font-size:15px;font-weight:700;color:var(--navy)}
+.area .lede{margin-top:18px}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font:700 19px/1.35 "Plus Jakarta Sans",sans-serif;color:var(--navy);min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:28px;height:28px;border-radius:50%;background:var(--sky) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231B3354' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/16px no-repeat}
+details[open] summary::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231B3354' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M6 12h12'/%3E%3C/svg%3E")}
+details p{padding:0 0 22px;color:var(--soft);font-size:17px;max-width:62ch}
+@media(max-width:860px){.area .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* about */
+.about{background:var(--sky)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(32px,5vw,80px);align-items:center}
+.about .mark{background:var(--gold);border-radius:28px;aspect-ratio:1;display:grid;place-items:center;max-width:360px}
+.about p{margin-top:16px;font-size:18px;max-width:62ch}
+@media(max-width:760px){.about .wrap{grid-template-columns:minmax(0,1fr)}.about .mark{max-width:200px}}
+
+/* contact */
 .contact{background:var(--navy);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start}
 .contact h2{color:#fff}
-.contact a{color:var(--gold);font-weight:700}
-.contact p{color:#DCE8F2;font-size:17px}
-.box{background:#fff;color:var(--ink);border-radius:16px;padding:26px}
-.box p{color:var(--ink)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:24px;font-size:14px;color:#52606D}
-.lead{display:flex;flex-direction:column;gap:12px}
-.lead .row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
-.lead label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600;color:var(--navy)}
-.lead input,.lead select{font:inherit;font-weight:400;font-size:16px;padding:10px 12px;border:1px solid #CBD5E1;border-radius:10px;background:#fff;color:var(--ink);width:100%}
-.lead input:focus,.lead select:focus{outline:2px solid var(--gold);border-color:var(--gold)}
-.lead button{border:0;cursor:pointer;font:inherit;font-weight:700;align-self:flex-start}
-.lead-msg{margin:0;font-size:14px}
+.contact .lede{color:#D9E3EF;margin-top:18px}
+.ways{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:14px}
+.ways a,.ways div{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:center;color:#fff;text-decoration:none}
+.ways .ico{width:48px;height:48px;background:rgba(244,185,66,.16);color:var(--gold);border-radius:14px}
+.ways small{display:block;color:#AFC0D4;font-size:14px}
+.ways b{font-size:18px;overflow-wrap:anywhere}
+.ways a:hover b{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.box{background:#fff;color:var(--ink);border-radius:24px;padding:clamp(22px,3vw,36px)}
+.box h3{font-size:24px}
+.box>p{margin:6px 0 18px;color:var(--soft);font-size:16px}
+.lead{display:flex;flex-direction:column;gap:14px}
+.lead .row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.lead label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:700;color:var(--navy)}
+.lead input,.lead select{font:inherit;font-weight:400;font-size:16px;min-height:50px;padding:10px 14px;border:1.5px solid #CBD2DC;border-radius:12px;background:#fff;color:var(--ink);width:100%}
+.lead input:focus,.lead select:focus{border-color:var(--navy);outline:3px solid rgba(244,185,66,.6);outline-offset:0}
+.lead button{align-self:stretch;margin-top:4px}
+.lead-msg{margin:0;font-size:15px}
+.privacy{font-size:14px;color:var(--soft);display:flex;gap:8px;align-items:flex-start}
+.privacy svg{flex:none;margin-top:3px}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:#132640;color:#AFC0D4;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:24px}
+footer a{color:#fff}
+
+/* phone call bar */
+.callbar{display:none}
+@media(max-width:700px){
+  .callbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.97);box-shadow:0 -6px 20px rgba(27,51,84,.14)}
+  .callbar .btn{min-height:50px;padding:10px 12px;font-size:16px}
+  body{padding-bottom:78px}
+}
 </style>
 </head>
 <body>
-<div class="bar">Opening soon in Kent, WA · Now booking tours for [MONTH YEAR]</div>
+
 <header><div class="wrap">
   <a class="brand" href="#top" aria-label="Golden Hour Adult Family Home, home">
-    <svg width="44" height="34" viewBox="0 0 170 130" aria-hidden="true"><circle cx="85" cy="92" r="46" fill="#F4B942"/><rect x="0" y="92" width="170" height="40" fill="#fff"/><line x1="14" y1="92" x2="156" y2="92" stroke="#1E3A5F" stroke-width="8" stroke-linecap="round"/><g stroke="#F4B942" stroke-width="9" stroke-linecap="round"><line x1="85" y1="10" x2="85" y2="26"/><line x1="33" y1="32" x2="43" y2="44"/><line x1="137" y1="32" x2="127" y2="44"/></g></svg>
-    <span>Golden Hour <small>Adult Family Home</small></span>
+    <svg width="44" height="34" viewBox="0 0 170 130" aria-hidden="true"><circle cx="85" cy="92" r="46" fill="#F4B942"/><rect x="0" y="92" width="170" height="40" fill="#FFF6E4"/><line x1="14" y1="92" x2="156" y2="92" stroke="#1B3354" stroke-width="8" stroke-linecap="round"/><g stroke="#F4B942" stroke-width="9" stroke-linecap="round"><line x1="85" y1="10" x2="85" y2="26"/><line x1="33" y1="32" x2="43" y2="44"/><line x1="137" y1="32" x2="127" y2="44"/></g></svg>
+    <span>Golden Hour<small>Adult Family Home</small></span>
   </a>
   <nav aria-label="Main">
-    <a href="#care">Care</a><a href="#home">Our home</a><a href="#about">About us</a><a href="#contact">Contact</a>
-    <a class="btn btn-gold" href="tel:[PHONE]">Call [PHONE]</a>
+    <div class="links"><a href="#care">Care</a><a href="#home">Our home</a><a href="#steps">Tours</a><a href="#faq">Questions</a><a href="#about">About us</a></div>
+    <a class="btn navy" href="tel:[PHONE]" aria-label="Call [PHONE]"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>Call [PHONE]</span></a>
   </nav>
 </div></header>
+
 <main id="top">
-  <div class="wrap hero">
-    <div>
-      <div class="eyebrow">SIX PRIVATE ROOMS · KENT, WASHINGTON</div>
-      <h1>Adult family home in Kent, WA</h1>
-      <p><strong>Personal care in a real home.</strong> Golden Hour is a six-bed adult family home on one level, with private rooms, a large back deck and caregivers on site 24 hours a day.</p>
-      <div class="actions"><a class="btn btn-navy" href="#contact">Book a tour</a><a class="btn btn-line" href="tel:[PHONE]">Call or text [PHONE]</a></div>
-    </div>
-    <div class="sun">
-      <svg width="170" height="130" viewBox="0 0 170 130" aria-hidden="true"><circle cx="85" cy="92" r="46" fill="#fff"/><rect x="0" y="92" width="170" height="40" fill="#F4B942"/><line x1="14" y1="92" x2="156" y2="92" stroke="#1E3A5F" stroke-width="6" stroke-linecap="round"/><g stroke="#fff" stroke-width="7" stroke-linecap="round"><line x1="85" y1="10" x2="85" y2="26"/><line x1="33" y1="32" x2="43" y2="44"/><line x1="137" y1="32" x2="127" y2="44"/><line x1="10" y1="70" x2="24" y2="74"/><line x1="160" y1="70" x2="146" y2="74"/></g></svg>
-      <strong>Opening soon</strong>
-      <span>9821 S 213th Pl, Kent, WA 98031</span>
-    </div>
-  </div>
-  <section class="cream"><div class="wrap">
-    <h2>Why families choose Golden Hour</h2>
-    <div class="cards">
-      <div class="card"><h3>A plan for each person</h3><p>Every resident gets a personal care plan, made with them and their family and updated as needs change.</p></div>
-      <div class="card"><h3>Private rooms, one level</h3><p>Six private bedrooms, no stairs, a ramp entry and a roll-in shower for wheelchairs and walkers.</p></div>
-      <div class="card"><h3>Specialty training</h3><p>Trained in dementia, mental health and developmental disabilities care.</p></div>
-      <div class="card"><h3>Fast answers</h3><p>We return every call within an hour and can usually assess within 24 hours.</p></div>
-    </div>
-  </div></section>
-  <section id="care"><div class="wrap two">
-    <div><h2>Care and services</h2><p style="font-size:17px;margin:0">Each resident has a care plan built with them and their family. We accept private pay and long-term care insurance; Medicaid contract [PENDING].</p></div>
-    <ul class="cols">
-      <li>24-hour care and supervision</li><li>Medication assistance</li><li>Bathing, dressing and grooming</li><li>Mobility and transfers</li><li>Home-cooked meals and snacks</li><li>Laundry and housekeeping</li><li>Daily activities and time outdoors</li><li>Coordination with doctors and hospice</li>
-    </ul>
-  </div></section>
-  <section id="home" class="sky"><div class="wrap">
-    <h2>Our home</h2>
-    <p style="font-size:17px;margin:0 0 20px">A single-level home with hardwood floors, ramps, a roll-in shower, and a backup generator and battery so care continues through power outages. Photos coming soon.</p>
-    <div class="cards">
-      <div class="card"><h3>Private bedrooms</h3><p>Six private rooms, each furnished, or bring your own things.</p></div>
-      <div class="card"><h3>Back deck and yard</h3><p>A large deck and a 9,600 sq ft lot for fresh air and sun.</p></div>
-      <div class="card"><h3>Living and dining</h3><p>Shared meals made from scratch in a family kitchen.</p></div>
-    </div>
-  </div></section>
-  <section class="cream"><div class="wrap two">
-    <div>
-      <h2>Areas we serve</h2>
-      <p style="font-size:17px;margin:0">Golden Hour is in Kent, Washington, near Valley Medical Center, MultiCare Auburn and St. Francis Hospital. We welcome residents and families from Kent, Renton, Auburn, Covington, Federal Way, Des Moines, Tukwila, SeaTac and across South King County.</p>
-    </div>
-    <div>
-      <h2>Questions families ask</h2>
-      <h3 style="font-size:18px;margin:0 0 4px">What is an adult family home?</h3>
-      <p style="margin:0 0 14px">A licensed home in a regular neighborhood that cares for up to six residents, with 24-hour staff, home-cooked meals and more one-on-one attention than most larger facilities. Many families choose one as an alternative to assisted living or a nursing home.</p>
-      <h3 style="font-size:18px;margin:0 0 4px">What kind of care do you provide?</h3>
-      <p style="margin:0 0 14px">Help with bathing, dressing, mobility and meals, medication assistance, and specialty care for dementia and memory loss, mental health and developmental disabilities.</p>
-      <h3 style="font-size:18px;margin:0 0 4px">How do I arrange a tour?</h3>
-      <p style="margin:0">Call or text [PHONE], email goldenhourafh@gmail.com, or use the form below and we'll call you back within an hour.</p>
-    </div>
-  </div></section>
-  <section id="about"><div class="wrap">
-    <h2>About us</h2>
-    <p style="font-size:17px;max-width:760px">Golden Hour is a locally owned adult family home in Kent. Our team is trained in adult family home administration, with specialty training in dementia, mental health and developmental disabilities. We believe care should feel like home: private rooms, home-cooked meals and people who know each resident by name.</p>
-    <p style="font-size:17px">We speak [LANGUAGES].</p>
-  </div></section>
-  <section id="contact" class="contact"><div class="wrap two">
-    <div>
-      <h2>Book a tour or make a referral</h2>
-      <p>Call or text <a href="tel:[PHONE]">[PHONE]</a> or email <a href="mailto:goldenhourafh@gmail.com">goldenhourafh@gmail.com</a>. We respond within an hour.</p>
-      <p>9821 S 213th Pl, Kent, WA 98031</p>
-    </div>
-    <div class="box">
-      <h3 style="margin-bottom:8px">Request a call</h3>
-      <p style="margin:0 0 12px">Leave your number and we'll call back within an hour. Please don't include medical details; we'll talk by phone.</p>
-      <form id="lead" class="lead" novalidate>
-        <div class="row2">
-          <label>Your name*<input name="entry.510165350" required autocomplete="name"></label>
-          <label>Phone*<input name="entry.2032855772" type="tel" required autocomplete="tel"></label>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="chip"><i></i>Opening soon · booking tours for [MONTH YEAR]</span>
+        <h1>A real home in Kent, with care day and night</h1>
+        <p class="lede">Golden Hour is a six-bed adult family home on one level. Your loved one gets a private room, home-cooked meals and caregivers on site 24 hours a day, close to the family who visits them.</p>
+        <div class="actions">
+          <a class="btn navy" href="#contact">Book a tour</a>
+          <a class="btn ghost" href="tel:[PHONE]">Call or text [PHONE]</a>
         </div>
-        <div class="row2">
-          <label>Email<input name="entry.1705534368" type="email" autocomplete="email"></label>
-          <label>Best time to call<input name="entry.167639689" placeholder="e.g. weekday mornings"></label>
-        </div>
-        <label>I am a*<select name="entry.1687076855" required><option value="">Choose one</option><option>Family member or friend</option><option>Case manager or social worker</option><option>Hospital or rehab discharge planner</option><option>Placement agency</option><option>Looking for myself</option></select></label>
-        <div class="row2">
-          <label>When is care needed?<select name="entry.1927342727"><option value="">Choose one</option><option>Right away</option><option>Within a month</option><option>In 1 to 3 months</option><option>Just exploring</option></select></label>
-          <label>How will care be paid for?<select name="entry.70558710"><option value="">Choose one</option><option>Private pay</option><option>Medicaid (COPES)</option><option>Long-term care insurance</option><option>VA benefits</option><option>Not sure yet</option></select></label>
-        </div>
-        <button class="btn btn-navy" type="submit">Request a call</button>
-        <p class="lead-msg" id="lead-msg" role="status"></p>
-      </form>
-      <script>
-      document.getElementById('lead').addEventListener('submit',function(e){
-        e.preventDefault();var f=e.target,m=document.getElementById('lead-msg');
-        if(!f.checkValidity()){m.textContent='Please add your name, phone number and who you are.';m.style.color='#B42318';f.reportValidity();return;}
-        var b=f.querySelector('button');b.disabled=true;b.textContent='Sending…';
-        fetch('https://docs.google.com/forms/d/e/1FAIpQLSe5Dh3E7NhBCvnKPVCUlNeTacNV8fk9hyq1pkMpB8VpNnA19Q/formResponse',{method:'POST',mode:'no-cors',body:new URLSearchParams(new FormData(f))})
-        .then(function(){f.innerHTML='<h3 style="margin:0 0 6px">Thank you!</h3><p style="margin:0">We got your request and will call you back within an hour.</p>';})
-        .catch(function(){b.disabled=false;b.textContent='Request a call';m.style.color='#B42318';m.innerHTML='That didn\'t go through. Please call us or <a href="https://docs.google.com/forms/d/e/1FAIpQLSe5Dh3E7NhBCvnKPVCUlNeTacNV8fk9hyq1pkMpB8VpNnA19Q/viewform" style="color:#1E3A5F">use this form</a>.';});
-      });
-      </script>
+        <ul class="reassure">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Calls returned within an hour</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Assessments usually within 24 hours</li>
+        </ul>
+      </div>
+      <aside class="visit" aria-labelledby="visit-h">
+        <h2 id="visit-h">Come see the home</h2>
+        <p>Walk the rooms, meet the people who'll give care, and ask anything.</p>
+        <dl>
+          <div><dt><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></dt><dd><b>9821 S 213th Pl</b>Kent, WA 98031</dd></div>
+          <div><dt><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg></dt><dd><b>Rooms open</b>[NUMBER] of 6 private rooms</dd></div>
+          <div><dt><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><b>Tour times</b>[TOUR DAYS AND HOURS]</dd></div>
+        </dl>
+        <a class="btn gold" href="#contact">Request a tour</a>
+      </aside>
     </div>
-  </div></section>
+    <svg class="scene" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of a single-story home with a back deck at sunset">
+      <defs>
+        <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF1C4" stop-opacity=".95"/><stop offset="1" stop-color="#FFE3A1" stop-opacity="0"/></radialGradient>
+        <linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3C27E"/><stop offset="1" stop-color="#EDB36E"/></linearGradient>
+        <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B6F8E"/><stop offset="1" stop-color="#3B5276"/></linearGradient>
+      </defs>
+      <circle cx="1130" cy="190" r="170" fill="url(#glow)"/>
+      <circle cx="1130" cy="196" r="62" fill="#FFF4D2"/>
+      <path d="M0 200 C180 150 330 170 470 182 C640 196 760 142 940 150 C1100 158 1250 196 1440 168 V300 H0Z" fill="url(#far)"/>
+      <path d="M0 232 C200 206 380 214 560 226 C760 240 900 206 1080 212 C1250 218 1350 236 1440 226 V300 H0Z" fill="url(#mid)"/>
+      <g fill="#2A4468"><path d="M128 250 L156 150 L184 250Z"/><path d="M168 252 L202 120 L236 252Z"/><path d="M1290 252 L1318 160 L1346 252Z"/><path d="M1330 252 L1360 128 L1390 252Z"/></g>
+      <g fill="#F2C579" opacity=".55"><path d="M202 120 L236 252 L220 252Z"/><path d="M1360 128 L1390 252 L1374 252Z"/><path d="M156 150 L184 250 L172 250Z"/></g>
+      <g>
+        <path d="M360 168 L560 112 L860 112 L1000 168Z" fill="#142846"/>
+        <path d="M860 112 L1000 168 L960 168 L840 120Z" fill="#E9A93A" opacity=".55"/>
+        <rect x="380" y="168" width="600" height="96" fill="#24426B"/>
+        <rect x="940" y="168" width="40" height="96" fill="#D99A3A" opacity=".5"/>
+        <g fill="#FFD27A"><rect x="420" y="192" width="64" height="44" rx="3"/><rect x="520" y="192" width="64" height="44" rx="3"/><rect x="780" y="192" width="64" height="44" rx="3"/><rect x="870" y="192" width="64" height="44" rx="3"/></g>
+        <g stroke="#24426B" stroke-width="3"><path d="M452 192v44M420 214h64M552 192v44M520 214h64M812 192v44M780 214h64M902 192v44M870 214h64"/></g>
+        <rect x="640" y="186" width="60" height="78" rx="3" fill="#F4B942"/>
+        <circle cx="688" cy="228" r="3.5" fill="#142846"/>
+        <path d="M612 264 H730 L742 276 H600Z" fill="#3B5276"/>
+        <rect x="980" y="236" width="230" height="10" fill="#7A5634"/>
+        <g stroke="#7A5634" stroke-width="5"><path d="M992 246v18M1050 246v18M1110 246v18M1198 246v18"/><path d="M980 214 H1210"/><path d="M1000 214v22M1040 214v22M1080 214v22M1120 214v22M1160 214v22M1200 214v22"/></g>
+      </g>
+      <path d="M0 262 C300 250 600 258 900 256 C1150 254 1300 260 1440 256 V300 H0Z" fill="#1B3354"/>
+    </svg>
+  </section>
+
+  <section class="figs" aria-label="Golden Hour at a glance">
+    <div class="wrap">
+      <div><b>6</b><span>private rooms, never more residents than that</span></div>
+      <div><b>24/7</b><span>caregivers on site, day and night</span></div>
+      <div><b>0</b><span>stairs: one level with a ramp entry</span></div>
+      <div><b>1 hr</b><span>to hear back after you call or text</span></div>
+    </div>
+  </section>
+
+  <section class="band who" id="care">
+    <div class="wrap">
+      <div>
+        <h2>Care for the person, not just the diagnosis</h2>
+        <p class="lede">Every resident gets a personal care plan, made with them and their family and updated as needs change. Our team has specialty training for the needs that are hardest to meet in a large facility.</p>
+      </div>
+      <ul class="needs">
+        <li><span class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5a3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0-3 3c0 1 .5 2 1.3 2.6A3.5 3.5 0 0 0 6 17a3 3 0 0 0 6 0z"/><path d="M12 5a3 3 0 0 1 3-3 3 3 0 0 1 3 3 3 3 0 0 1 3 3c0 1-.5 2-1.3 2.6A3.5 3.5 0 0 1 18 17a3 3 0 0 1-6 0z"/></svg></span><div><h3>Dementia and memory loss</h3><p>Calm routines, a familiar small household and caregivers trained in dementia care.</p></div></li>
+        <li><span class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></span><div><h3>Mental health</h3><p>Steady, respectful support from staff with mental health specialty training.</p></div></li>
+        <li><span class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M3 21v-2a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v2"/><path d="M16 3.5a3 3 0 0 1 0 7M21 21v-2a5 5 0 0 0-3-4.6"/></svg></span><div><h3>Developmental disabilities</h3><p>Care that builds on each person's abilities and daily routine.</p></div></li>
+        <li><span class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M12 6v7h5l2 6"/><path d="M8 10a6 6 0 1 0 8.5 7.5"/></svg></span><div><h3>Mobility and daily living</h3><p>Help with transfers, walking, bathing, dressing, meals and medication.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band home" id="home">
+    <div class="wrap">
+      <div class="top">
+        <div><h2>Built for safety, set up like a home</h2><p class="lede" style="margin-top:16px">A single-level house on a quiet Kent street, ready for walkers and wheelchairs.</p></div>
+      </div>
+      <div class="feats">
+        <div class="feat"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20h20M5 20V9h14v11M9 20v-5h6v5"/></svg></span><h3>Private bedrooms</h3><p>Six private rooms, each furnished, or bring your own things.</p></div>
+        <div class="feat"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M3 20 15 12h6v8"/><circle cx="9" cy="6" r="2"/></svg></span><h3>One level, ramp entry</h3><p>No stairs anywhere, with ramps for wheelchairs and walkers.</p></div>
+        <div class="feat"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V6a3 3 0 0 1 6 0"/><path d="M8 10h6"/><path d="M10 14v.01M13 14v.01M16 14v.01M11.5 17v.01M14.5 17v.01"/><path d="M3 21h18"/></svg></span><h3>Roll-in shower</h3><p>Safe, step-free bathing with room for a caregiver to help.</p></div>
+        <div class="feat"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><h3>Backup power</h3><p>A generator and battery keep care going through power outages.</p></div>
+        <div class="feat"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="4"/><path d="M12 1v2M4.2 4.2l1.4 1.4M1 12h2M21 12h2M18.4 5.6l1.4-1.4M2 20h20"/></svg></span><h3>Back deck and yard</h3><p>A large deck and a 9,600 sq ft lot for fresh air and sun.</p></div>
+        <div class="feat"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M8 7c0-1 1-1.5 1-2.5M12 7c0-1 1-1.5 1-2.5M16 7c0-1 1-1.5 1-2.5"/></svg></span><h3>Living and dining</h3><p>Shared meals made from scratch in a family kitchen, with hardwood floors throughout.</p></div>
+      </div>
+      <p class="note">Photos are coming soon. The best way to see it is in person. <a class="btn ghost" href="#contact">Book a tour</a></p>
+    </div>
+  </section>
+
+  <section class="band" id="steps">
+    <div class="wrap">
+      <h2>From first call to move-in</h2>
+      <p class="lede" style="margin-top:16px">No pressure and no obligation. Here's what happens when you reach out.</p>
+      <ol class="steps">
+        <li><h3>Call, text or send the form</h3><p>We call you back within an hour to learn about your loved one.</p></li>
+        <li><h3>Tour the home</h3><p>See the rooms and deck, meet the team and ask every question you have.</p></li>
+        <li><h3>Care assessment</h3><p>Usually within 24 hours, so we can plan care around real needs.</p></li>
+        <li><h3>Plan the move</h3><p>We build the care plan together and set a move-in day that works for your family.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band care">
+    <div class="wrap">
+      <div>
+        <h2>Everything daily life needs</h2>
+        <ul class="svc">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>24-hour care and supervision</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Medication assistance</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Bathing, dressing and grooming</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Mobility and transfers</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Home-cooked meals and snacks</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Laundry and housekeeping</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Daily activities and time outdoors</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Coordination with doctors and hospice</li>
+        </ul>
+      </div>
+      <div class="pay">
+        <h3>Paying for care</h3>
+        <ul>
+          <li>Private pay<b class="yes">Accepted</b></li>
+          <li>Long-term care insurance<b class="yes">Accepted</b></li>
+          <li>Medicaid (COPES)<b class="pend">[PENDING]</b></li>
+        </ul>
+        <p class="small">Not sure how you'll pay? Call us. We're glad to talk through your options before you decide anything.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band area" id="faq">
+    <div class="wrap">
+      <div>
+        <h2>Close to the people and hospitals you rely on</h2>
+        <p class="lede">Golden Hour is in Kent, near Valley Medical Center, MultiCare Auburn and St. Francis Hospital. We welcome residents and families from across South King County.</p>
+        <ul class="towns"><li>Kent</li><li>Renton</li><li>Auburn</li><li>Covington</li><li>Federal Way</li><li>Des Moines</li><li>Tukwila</li><li>SeaTac</li></ul>
+      </div>
+      <div>
+        <h2 style="font-size:clamp(26px,2.6vw,32px);margin-bottom:12px">Questions families ask</h2>
+        <details open><summary>What is an adult family home?</summary><p>A licensed home in a regular neighborhood that cares for up to six residents, with 24-hour staff, home-cooked meals and more one-on-one attention than most larger facilities. Many families choose one as an alternative to assisted living or a nursing home.</p></details>
+        <details><summary>What kind of care do you provide?</summary><p>Help with bathing, dressing, mobility and meals, medication assistance, and specialty care for dementia and memory loss, mental health and developmental disabilities.</p></details>
+        <details><summary>How quickly can someone move in?</summary><p>We return calls within an hour and can usually complete an assessment within 24 hours. Once the care plan is ready and a room is open, we'll set a move-in day with you.</p></details>
+        <details><summary>What happens if the power goes out?</summary><p>The home has a backup generator and battery, so lights, equipment and care continue through outages.</p></details>
+        <details><summary>How do I arrange a tour?</summary><p>Call or text [PHONE], email goldenhourafh@gmail.com, or use the form below and we'll call you back within an hour.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band about" id="about">
+    <div class="wrap">
+      <div class="mark" aria-hidden="true">
+        <svg width="62%" viewBox="0 0 170 130"><circle cx="85" cy="92" r="46" fill="#FFFFFF"/><rect x="0" y="92" width="170" height="40" fill="#F4B942"/><line x1="14" y1="92" x2="156" y2="92" stroke="#1B3354" stroke-width="6" stroke-linecap="round"/><g stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"><line x1="85" y1="10" x2="85" y2="26"/><line x1="33" y1="32" x2="43" y2="44"/><line x1="137" y1="32" x2="127" y2="44"/><line x1="10" y1="70" x2="24" y2="74"/><line x1="160" y1="70" x2="146" y2="74"/></g></svg>
+      </div>
+      <div>
+        <h2>Locally owned, and here for the long run</h2>
+        <p>Golden Hour is a locally owned adult family home in Kent. Our team is trained in adult family home administration, with specialty training in dementia, mental health and developmental disabilities.</p>
+        <p>We believe care should feel like home: private rooms, home-cooked meals and people who know each resident by name. We speak [LANGUAGES].</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band contact" id="contact">
+    <div class="wrap">
+      <div>
+        <h2>Book a tour or make a referral</h2>
+        <p class="lede">Families, case managers, discharge planners and placement agencies are all welcome. Reach us however is easiest. We respond within an hour.</p>
+        <ul class="ways">
+          <li><a href="tel:[PHONE]"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>Call or text</small><b>[PHONE]</b></span></a></li>
+          <li><a href="mailto:goldenhourafh@gmail.com"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></span><span><small>Email</small><b>goldenhourafh@gmail.com</b></span></a></li>
+          <li><div><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>Visit</small><b>9821 S 213th Pl, Kent, WA 98031</b></span></div></li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Request a call</h3>
+        <p>Leave your number and we'll call back within an hour to set up a tour.</p>
+        <form id="lead" class="lead" novalidate>
+          <div class="row2">
+            <label for="f-name">Your name*<input id="f-name" name="entry.510165350" required autocomplete="name"></label>
+            <label for="f-phone">Phone*<input id="f-phone" name="entry.2032855772" type="tel" required autocomplete="tel"></label>
+          </div>
+          <div class="row2">
+            <label for="f-email">Email<input id="f-email" name="entry.1705534368" type="email" autocomplete="email"></label>
+            <label for="f-time">Best time to call<input id="f-time" name="entry.167639689" placeholder="e.g. weekday mornings"></label>
+          </div>
+          <label for="f-who">I am a*<select id="f-who" name="entry.1687076855" required><option value="">Choose one</option><option>Family member or friend</option><option>Case manager or social worker</option><option>Hospital or rehab discharge planner</option><option>Placement agency</option><option>Looking for myself</option></select></label>
+          <div class="row2">
+            <label for="f-when">When is care needed?<select id="f-when" name="entry.1927342727"><option value="">Choose one</option><option>Right away</option><option>Within a month</option><option>In 1 to 3 months</option><option>Just exploring</option></select></label>
+            <label for="f-pay">How will care be paid for?<select id="f-pay" name="entry.70558710"><option value="">Choose one</option><option>Private pay</option><option>Medicaid (COPES)</option><option>Long-term care insurance</option><option>VA benefits</option><option>Not sure yet</option></select></label>
+          </div>
+          <button class="btn navy" type="submit">Request a call</button>
+          <p class="privacy"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Please don't include medical details here. We'll talk by phone.</p>
+          <p class="lead-msg" id="lead-msg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
 </main>
+
 <footer><div class="wrap">
   <span>© Golden Hour Adult Family Home LLC · Kent, WA</span>
   <span><a href="https://www.facebook.com/profile.php?id=61597761571705">Facebook</a> · DSHS license # [ADD AFTER LICENSING]</span>
 </div></footer>
+
+<div class="callbar" role="region" aria-label="Quick contact">
+  <a class="btn navy" href="tel:[PHONE]">Call now</a>
+  <a class="btn gold" href="#contact">Book a tour</a>
+</div>
+
+<script>
+{
+  const f = document.getElementById('lead');
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    const m = document.getElementById('lead-msg');
+    if (!f.checkValidity()) {
+      m.textContent = 'Please add your name, phone number and who you are.';
+      m.style.color = '#B42318';
+      f.reportValidity();
+      return;
+    }
+    const b = f.querySelector('button');
+    b.disabled = true;
+    b.textContent = 'Sending…';
+    fetch('https://docs.google.com/forms/d/e/1FAIpQLSe5Dh3E7NhBCvnKPVCUlNeTacNV8fk9hyq1pkMpB8VpNnA19Q/formResponse', {method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f))})
+      .then(function () {
+        f.innerHTML = '<h3 style="margin:0 0 6px">Thank you. We got your request.</h3><p style="margin:0;color:#4A5668">We\'ll call you back within an hour to set up a tour.</p>';
+      })
+      .catch(function () {
+        b.disabled = false;
+        b.textContent = 'Request a call';
+        m.style.color = '#B42318';
+        m.innerHTML = 'That didn\'t go through. Please call us or <a href="https://docs.google.com/forms/d/e/1FAIpQLSe5Dh3E7NhBCvnKPVCUlNeTacNV8fk9hyq1pkMpB8VpNnA19Q/viewform" style="color:#1B3354">use this form</a>.';
+      });
+  });
+}
+</script>
 </body>
 </html>
